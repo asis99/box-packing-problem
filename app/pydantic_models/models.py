@@ -11,7 +11,7 @@ class PackageIn(BaseModel):
     weight: float = Field(gt=0)
 
 
-# model t0 capture the final output 
+# model to capture box pack result
 class BoxResult(BaseModel):
     box_type: str
     package_ids: list[int]
